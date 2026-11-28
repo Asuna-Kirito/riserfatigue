@@ -1,14 +1,16 @@
-# Notch Fatigue Software · 焊缝缺口应力疲劳分析
+# RiserFatigue · 深海立管环焊缝缺口应力疲劳分析软件
 
 海洋立管和管道环焊缝的疲劳寿命分析软件。软件读入 ANSYS 有限元模型在单位载荷下的焊趾应力和 OrcaFlex 动力分析给出的焊缝截面内力时程，
 按 IIW 有效缺口应力法逐个焊趾节点计算疲劳寿命，给出危险位置、评定方法、逐步计算书和工程报告。焊趾按半径 1 mm 的虚拟圆角计算。
 
-本仓库发布已编译的 Windows x64 和 Linux x64 程序以及使用文档，不含源代码。
+本仓库发布已编译的 Windows x64 和 Linux x64 程序以及使用文档，不含源代码。界面有中文和 English 两种语言，在左下角“软件设置”中切换。
+
+RiserFatigue assesses the fatigue life of deep-sea riser girth welds with the IIW effective notch stress method (1 mm fictitious toe radius), from ANSYS unit-load stresses and OrcaFlex section-force time histories. The interface is available in Chinese and English (Preferences, bottom left).
 
 | 版本 | 平台 | 下载 |
 |---|---|---|
-| 1.1.0 | Windows 10、Windows 11，64 位 | [Releases](../../releases/latest) 中的 `NotchFatigue_v1.1.0_win-x64.zip`，也可以用本仓库的 [`Windows-x64`](Windows-x64) 文件夹 |
-| 1.1.0 | Linux x86-64，Ubuntu 22.04、Debian 12 及更新版本 | [Releases](../../releases/latest) 中的 `NotchFatigue_v1.1.0_linux-x64.tar.gz` |
+| 1.2.0 | Windows 10、Windows 11，64 位 | [Releases](../../releases/latest) 中的 `RiserFatigue_v1.2.0_win-x64.zip`，也可以用本仓库的 [`Windows-x64`](Windows-x64) 文件夹 |
+| 1.2.0 | Linux x86-64，Ubuntu 22.04、Debian 12 及更新版本 | [Releases](../../releases/latest) 中的 `RiserFatigue_v1.2.0_linux-x64.tar.gz` |
 
 ARM 处理器的电脑不提供单独的版本，详见 [平台支持](docs/平台支持.md)。
 
@@ -16,21 +18,21 @@ ARM 处理器的电脑不提供单独的版本，详见 [平台支持](docs/平�
 
 ## 下载与安装
 
-推荐从 Releases 下载压缩包。Windows 下载 `NotchFatigue_v1.1.0_win-x64.zip`，Linux 下载 `NotchFatigue_v1.1.0_linux-x64.tar.gz`，解压到任意文件夹即可使用，不需要安装 Python 或其他运行库，路径中可以有中文。
+推荐从 Releases 下载压缩包。Windows 下载 `RiserFatigue_v1.2.0_win-x64.zip`，Linux 下载 `RiserFatigue_v1.2.0_linux-x64.tar.gz`，解压到任意文件夹即可使用，不需要安装 Python 或其他运行库，路径中可以有中文。
 
-Windows 也可以点页面上方的 Code → Download ZIP 下载整个仓库，解压后进入 `Windows-x64\焊缝缺口应力疲劳分析`。仓库中最大的文件 `llvmlite.dll` 用 Git LFS 存放，如果解压后提示这个文件缺少或损坏，请改用 Releases 压缩包。
+Windows 也可以点页面上方的 Code → Download ZIP 下载整个仓库，解压后进入 `Windows-x64\深海立管环焊缝缺口应力疲劳分析软件`。仓库中最大的文件 `llvmlite.dll` 用 Git LFS 存放，如果解压后提示这个文件缺少或损坏，请改用 Releases 压缩包。
 
-Linux 解压后在终端运行 `./焊缝缺口应力疲劳分析/焊缝缺口应力疲劳分析`，需要图形桌面。Ubuntu、Debian 缺少 Qt 运行库时先运行：
+Linux 解压后在终端运行 `./深海立管环焊缝缺口应力疲劳分析软件/深海立管环焊缝缺口应力疲劳分析软件`，需要图形桌面。Ubuntu、Debian 缺少 Qt 运行库时先运行：
 
 ```
 sudo apt install libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
 ```
 
-1.1.0 解压后的文件夹：
+1.2.0 解压后的文件夹：
 
 ```
-焊缝缺口应力疲劳分析\
-├─ 焊缝缺口应力疲劳分析.exe     双击运行，Linux 版没有 .exe 后缀
+深海立管环焊缝缺口应力疲劳分析软件\
+├─ 深海立管环焊缝缺口应力疲劳分析软件.exe     双击运行，Linux 版没有 .exe 后缀
 ├─ scripts\                     ANSYS Mechanical 中运行的检查与导出脚本
 ├─ data\models\                 单位载荷模型，附带一个外径 294 mm、壁厚 20 mm 的环焊缝示例
 ├─ data\loads\                  导入的载荷文件
@@ -93,7 +95,7 @@ sudo apt install libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
 
 | 位置 | 内容 |
 |---|---|
-| `Windows-x64/焊缝缺口应力疲劳分析/` | Windows 版程序，与 Releases 压缩包相同，可以直接运行 |
+| `Windows-x64/深海立管环焊缝缺口应力疲劳分析软件/` | Windows 版程序，与 Releases 压缩包相同，可以直接运行 |
 | `示例数据/` | 人工合成的焊缝截面内力时程 |
 | `docs/` | 使用文档 |
 
