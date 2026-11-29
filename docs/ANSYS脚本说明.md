@@ -1,6 +1,6 @@
 # ANSYS 脚本说明
 
-1.2.0 随软件提供的 ANSYS Mechanical 脚本在程序文件夹的 `scripts` 中，共 01～06 号，全部在 Mechanical 中运行；模型向导可按模型的管道与焊缝尺寸重新生成这套脚本。
+1.2.2 随软件提供的 ANSYS Mechanical 脚本在程序文件夹的 `scripts` 中，共 01～06 号，全部在 Mechanical 中运行；模型向导可按模型的管道与焊缝尺寸重新生成这套脚本。
 
 ## 运行方法
 
