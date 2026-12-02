@@ -16,8 +16,8 @@ Fatigue life of deep-sea riser girth welds by the IIW effective notch stress met
 
 | 平台 | 文件 |
 |---|---|
-| Windows 10 / 11，64 位 | `RiserFatigue_v1.2.3_win-x64.zip` |
-| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | `RiserFatigue_v1.2.3_linux-x64.tar.gz` |
+| Windows 10 / 11，64 位 | `RiserFatigue_v1.2.4_win-x64.zip` |
+| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | `RiserFatigue_v1.2.4_linux-x64.tar.gz` |
 
 在 [Releases](../../releases/latest) 中下载。解压即用，不需要安装 Python 或运行库，不写注册表。
 不要解压到 `C:\Program Files` 等不能写入的位置。仓库中的 [`Windows-x64`](Windows-x64) 文件夹与 Windows 压缩包内容相同。
