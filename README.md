@@ -16,8 +16,8 @@ Fatigue life of deep-sea riser girth welds by the IIW effective notch stress met
 
 | 平台 | 文件 |
 |---|---|
-| Windows 10 / 11，64 位 | `RiserFatigue_v1.2.4_win-x64.zip` |
-| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | `RiserFatigue_v1.2.4_linux-x64.tar.gz` |
+| Windows 10 / 11，64 位 | `RiserFatigue_v1.3.0_win-x64.zip` |
+| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | `RiserFatigue_v1.3.0_linux-x64.tar.gz` |
 
 在 [Releases](../../releases/latest) 中下载。解压即用，不需要安装 Python 或运行库，不写注册表。
 不要解压到 `C:\Program Files` 等不能写入的位置。仓库中的 [`Windows-x64`](Windows-x64) 文件夹与 Windows 压缩包内容相同。
@@ -30,14 +30,14 @@ sudo apt install libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
 
 ## 功能
 
-- **模型**：向导输入管道与焊缝尺寸，按比例画出截面；生成 ANSYS Mechanical 导出脚本；管段和五种试件模型
+- **模型**：向导输入管道与焊缝尺寸，按比例画出截面；生成 ANSYS Mechanical 导出脚本；管段、快速接头焊缝和五种试件模型；未建进有限元模型的错边、不圆度、管轴夹角按公式修正
 - **载荷**：读取 CSV、TXT、Excel，自动识别列、单位、截面和海况号；自动跳过 OrcaFlex 建立阶段和其后的过渡段
 - **评定**：逐节点判别单轴、剪切、比例多轴、非比例多轴状态并选用 IIW 对应方法；缺口屈服时用应变寿命校核
 - **S-N 曲线**：内置 IIW、DNV-RP-C203 空气、海水、阴极保护、自由腐蚀曲线；自定义曲线可填参数或直接输入公式
 - **全海况**：按海况散布表合成年寿命，多随机种子平均，未计算海况可保守归并；失效概率与可靠指标
 - **结果**：寿命圆周分布、危险节点、单节点计算书、三维着色、工况对比、试验对比、裂纹扩展
 - **报告**：Excel 全部节点表，Word 计算报告和全海况合成报告
-- **项目**：模型、队列、结果、海况表和设置保存为一个 `.nfproj` 文件
+- **项目**：模型、队列、结果、海况表和设置保存为一个 `.rfproj` 文件，每个工况的结果是一个 `.rftask` 文件（1.2 的 `.nfproj`、`.nftask` 仍能打开）
 
 ## 快速开始
 
