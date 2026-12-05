@@ -1,0 +1,91 @@
+深海立管环焊缝缺口应力疲劳分析软件（RiserFatigue）软件许可协议
+
+版权所有 © 2026 Asuna-Kirito。保留所有权利。
+
+本软件是专有软件，不是开源软件。本软件的源代码不公开，也不随本协议授予。
+下载、解压、安装或使用本软件，即表示接受本协议。不接受本协议的，不得使用本软件。
+
+一、许可范围
+
+1. 个人和单位可以免费下载、安装和使用本软件，用于学习、科研、教学和工程分析，包括在工程项目中使用本软件的计算结果。
+2. 可以按原样、完整地转发本软件的官方发布包，但不得收取费用，不得删改本协议、版权声明和第三方许可文件。
+
+二、限制
+
+未经著作权人书面许可，不得：
+
+1. 对本软件进行反向工程、反编译、反汇编，或以其他方式试图获取源代码、算法实现和内部数据格式，适用法律明确允许的除外；
+2. 修改、改编、翻译本软件，或基于本软件制作衍生作品；
+3. 出售、出租、出借本软件，或将本软件作为收费产品、收费服务的一部分提供；
+4. 删除、遮盖或更改本软件中的版权声明、商标、软件名称和本协议；
+5. 以著作权人名义发布、声明或推广任何经修改的版本。
+
+三、第三方组件
+
+本软件发布包中包含的第三方组件按各自的许可证授权，见 THIRD-PARTY-NOTICES.md 及 _internal 文件夹中各组件的许可证文本。本协议不限制使用者依据这些许可证享有的权利，包括按 LGPL v3 替换 Qt 动态库的权利。
+
+四、知识产权
+
+本软件的著作权及相关知识产权归著作权人所有。本协议只授予使用许可，不转让任何所有权。
+
+五、免责声明
+
+本软件按“现状”提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性和计算结果正确性的担保。
+疲劳评定结果取决于有限元模型、载荷数据、S-N 曲线和安全系数的选择，使用者应按相关规范自行判断并承担使用结果的责任。
+在适用法律允许的最大范围内，著作权人对因使用或无法使用本软件造成的任何直接或间接损失不承担责任。
+
+六、终止
+
+违反本协议任何条款的，许可自动终止，使用者应停止使用并删除本软件的全部副本。
+
+七、其他
+
+本协议适用中华人民共和国法律。如需本协议以外的授权（例如商业使用、获取源代码或二次开发），请通过本项目的 GitHub 仓库联系著作权人。
+本协议的英文译本仅供参考，两者不一致时以中文为准。
+
+------------------------------------------------------------------------
+
+RiserFatigue Software License Agreement (English translation, for reference)
+
+Copyright (c) 2026 Asuna-Kirito. All rights reserved.
+
+This software is proprietary, not open source. Its source code is not published and is not licensed under this agreement.
+By downloading, extracting, installing or using the software you accept this agreement. If you do not accept it, do not use the software.
+
+1. Grant
+
+1.1 Individuals and organisations may download, install and use the software free of charge for study, research, teaching and engineering analysis, including use of its results in engineering projects.
+1.2 You may redistribute the official release package unchanged and complete, free of charge, without removing or altering this agreement, the copyright notice or the third-party license files.
+
+2. Restrictions
+
+Without written permission from the copyright holder you may not:
+
+2.1 reverse engineer, decompile or disassemble the software, or otherwise try to obtain its source code, algorithm implementation or internal data formats, except where applicable law expressly permits it;
+2.2 modify, adapt or translate the software, or create derivative works based on it;
+2.3 sell, rent or lend the software, or provide it as part of a paid product or service;
+2.4 remove, obscure or alter copyright notices, trademarks, the software name or this agreement;
+2.5 publish, describe or promote any modified version in the copyright holder's name.
+
+3. Third-party components
+
+Third-party components in the release package are licensed under their own licenses, listed in THIRD-PARTY-NOTICES.md and in the license texts inside the _internal folder. This agreement does not limit any rights granted by those licenses, including the right to replace the Qt libraries under LGPL v3.
+
+4. Ownership
+
+The copyright and related intellectual property in the software belong to the copyright holder. This agreement grants a license to use only and transfers no ownership.
+
+5. Disclaimer
+
+The software is provided "as is", without warranty of any kind, express or implied, including warranties of merchantability, fitness for a particular purpose and correctness of results.
+Fatigue assessment results depend on the finite element model, load data, S-N curves and safety factors chosen; users must judge them against the applicable codes and are responsible for how the results are used.
+To the maximum extent permitted by law, the copyright holder is not liable for any direct or indirect loss arising from the use of, or inability to use, the software.
+
+6. Termination
+
+This license terminates automatically if you breach any of its terms; you must then stop using the software and delete all copies.
+
+7. General
+
+This agreement is governed by the laws of the People's Republic of China. For rights beyond this agreement, such as commercial use, source code access or further development, contact the copyright holder through the project's GitHub repository.
+If the Chinese text and this translation differ, the Chinese text prevails.

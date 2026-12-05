@@ -4,6 +4,7 @@
 
 [![Release](https://img.shields.io/github/v/release/Asuna-Kirito/riserfatigue)](../../releases/latest)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64%20%7C%20Linux%20x64-informational)
+![License](https://img.shields.io/badge/license-proprietary%20freeware-lightgrey)
 
 按 IIW 有效缺口应力法（焊趾 1 mm 虚拟圆角）计算深海立管环焊缝每个焊趾节点的疲劳寿命。
 输入是 ANSYS 局部模型的单位载荷应力和 OrcaFlex 的焊缝截面内力时程，输出是危险位置、寿命和逐步计算书。
@@ -67,7 +68,9 @@ sudo apt install libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
 - 4 GB 内存，1 GB 硬盘空间
 - 三维页需要 OpenGL 2.1
 
-## 说明
+## 许可
+
+本软件是专有软件，可免费用于学习、科研、教学和工程分析，不得反向工程、修改或出售。完整条款见 [LICENSE](LICENSE)。
+第三方组件按各自的许可证授权，见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
 
 计算结果是否适用于工程，取决于有限元模型、载荷来源、S-N 曲线和安全系数的选择，由使用者按规范判断。
-第三方组件及许可见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
