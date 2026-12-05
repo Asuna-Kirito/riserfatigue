@@ -1,0 +1,8 @@
+RiserFatigue 深海立管环焊缝缺口应力疲劳分析软件
+Copyright 2026 Asuna-Kirito
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+The release packages also contain third-party components that are licensed
+under their own terms. See THIRD-PARTY-NOTICES.md and the license files in
+the _internal folder.
