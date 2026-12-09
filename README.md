@@ -17,13 +17,31 @@ Fatigue life of deep-sea riser girth welds by the IIW effective notch stress met
 
 | 平台 | 文件 |
 |---|---|
-| Windows 10 / 11，64 位 | `RiserFatigue_v1.3.0_win-x64.zip` |
-| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | `RiserFatigue_v1.3.0_linux-x64.tar.gz` |
+| Windows 10 / 11，64 位 | `RiserFatigue_v1.3.1_win-x64_setup.exe` |
+| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | 用下面的安装脚本，或下载 `RiserFatigue_v1.3.1_linux-x64.tar.gz` |
 
-在 [Releases](../../releases/latest) 中下载。解压即用，不需要安装 Python 或运行库，不写注册表。
-不要解压到 `C:\Program Files` 等不能写入的位置。仓库中的 [`Windows-x64`](Windows-x64) 文件夹与 Windows 压缩包内容相同。
+在 [Releases](../../releases/latest) 中下载。不需要安装 Python 或运行库，不写注册表。
 
-Linux 缺 Qt 运行库时：
+### Windows
+
+双击安装包，选择安装位置，解出程序文件夹后运行其中的 `深海立管环焊缝缺口应力疲劳分析软件.exe`。
+不要选 `C:\Program Files` 等不能写入的位置。卸载时删除程序文件夹即可。仓库中的 [`Windows-x64`](Windows-x64) 文件夹与安装包内容相同。
+
+### Linux
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Asuna-Kirito/riserfatigue/main/install.sh | sh
+```
+
+脚本从 Releases 下载最新的 Linux 包，装到 `~/.local/opt/riserfatigue`，不需要 root。装好后：
+
+- `riserfatigue` 打开界面，应用菜单中也有 RiserFatigue
+- `riserfatigue run --model 模型.npz --load 载荷.csv --env sea --out 结果` 不开界面计算，没有图形桌面的服务器也能用
+- 升级时再运行一次脚本，项目、结果和设置会复制到新版本
+- 卸载：`sh install.sh --uninstall`
+
+指定版本或用已下载的包：`sh install.sh --version 1.3.1`、`sh install.sh --file RiserFatigue_v1.3.1_linux-x64.tar.gz`。
+界面缺 Qt 运行库时脚本会提示，Ubuntu、Debian 上运行：
 
 ```sh
 sudo apt install libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
@@ -38,11 +56,12 @@ sudo apt install libxcb-cursor0 libegl1 libgl1 libxkbcommon-x11-0
 - **全海况**：按海况散布表合成年寿命，多随机种子平均，未计算海况可保守归并；失效概率与可靠指标
 - **结果**：寿命圆周分布、危险节点、单节点计算书、三维着色、工况对比、试验对比、裂纹扩展
 - **报告**：Excel 全部节点表，Word 计算报告和全海况合成报告
-- **项目**：模型、队列、结果、海况表和设置保存为一个 `.rfproj` 文件，每个工况的结果是一个 `.rftask` 文件
+- **项目**：模型、队列、结果、海况表和设置保存为 `.rfproj` 项目文件和同名数据文件夹，可归档为一个 `.rfz` 文件；每个工况的结果是一个 `.rftask` 文件
+- **命令行**：不开界面计算单个工况或按海况表合成全海况年寿命，适合服务器批量运行
 
 ## 快速开始
 
-1. 解压后运行 `深海立管环焊缝缺口应力疲劳分析软件.exe`，模型页已载入示例模型。
+1. 安装后运行 `深海立管环焊缝缺口应力疲劳分析软件.exe`（Linux 为 `riserfatigue`），模型页已载入示例模型。
 2. 把 [`示例数据/示例载荷_焊缝截面.csv`](示例数据) 拖进窗口，核对列后加入计算队列。
 3. 计算页点“开始计算”。
 4. 结果页查看最短寿命和危险节点，双击节点看逐步计算。
