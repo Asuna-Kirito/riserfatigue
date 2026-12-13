@@ -17,8 +17,8 @@ Fatigue life of deep-sea riser girth welds by the IIW effective notch stress met
 
 | 平台 | 文件 |
 |---|---|
-| Windows 10 / 11，64 位 | `RiserFatigue_v1.3.1_win-x64_setup.exe` |
-| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | 用下面的安装脚本，或下载 `RiserFatigue_v1.3.1_linux-x64.tar.gz` |
+| Windows 10 / 11，64 位 | `RiserFatigue_v1.3.2_win-x64_setup.exe` |
+| Linux x86-64，Ubuntu 22.04、Debian 12 及以后 | 用下面的安装脚本，或下载 `RiserFatigue_v1.3.2_linux-x64.tar.gz` |
 
 在 [Releases](../../releases/latest) 中下载。不需要安装 Python 或运行库，不写注册表。
 
@@ -40,7 +40,7 @@ curl -fsSL https://raw.githubusercontent.com/Asuna-Kirito/riserfatigue/main/inst
 - 升级时再运行一次脚本，项目、结果和设置会复制到新版本
 - 卸载：`sh install.sh --uninstall`
 
-指定版本或用已下载的包：`sh install.sh --version 1.3.1`、`sh install.sh --file RiserFatigue_v1.3.1_linux-x64.tar.gz`。
+指定版本或用已下载的包：`sh install.sh --version 1.3.2`、`sh install.sh --file RiserFatigue_v1.3.2_linux-x64.tar.gz`。
 界面缺 Qt 运行库时脚本会提示，Ubuntu、Debian 上运行：
 
 ```sh

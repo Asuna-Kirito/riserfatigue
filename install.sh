@@ -2,7 +2,7 @@
 # RiserFatigue（深海立管环焊缝缺口应力疲劳分析软件）Linux 安装脚本
 #
 #   curl -fsSL https://raw.githubusercontent.com/Asuna-Kirito/riserfatigue/main/install.sh | sh
-#   sh install.sh [--version 1.3.1] [--prefix ~/.local] [--file 已下载的.tar.gz] [--dry-run]
+#   sh install.sh [--version 1.3.2] [--prefix ~/.local] [--file 已下载的.tar.gz] [--dry-run]
 #   sh install.sh --uninstall [--purge]
 #
 # 装到 ~/.local/opt/riserfatigue/<版本>，不需要 root。命令 riserfatigue 打开界面，
